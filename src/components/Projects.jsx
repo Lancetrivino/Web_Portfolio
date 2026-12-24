@@ -13,6 +13,22 @@ const projects = [
     code: 'https://github.com/Lancetrivino/Alagad-carwash-inventory',
   },
   {
+    title: 'The Happy Curve Dental Clinic',
+    image: '/Happy_Curve.webp',
+    desc: 'A website and online booking system for a dental clinic in Mendez, Cavite. Patients pick a service, date, and time, and the database blocks double bookings. Staff confirm appointments and block off holidays from a private dashboard.',
+    stack: ['React', 'Supabase', 'PostgreSQL', 'Tailwind CSS', 'PWA'],
+    live: 'https://happycurvedental.happycurvedc.workers.dev/',
+    code: 'https://github.com/Lancetrivino/happycurvedental',
+  },
+  {
+    title: 'The Institooth Dental Clinic',
+    image: '/Institooth.webp',
+    desc: 'A website for a dental clinic and laboratory in Baclaran, Parañaque. Patients can compare services and prices, see before-and-after results, and book an appointment online.',
+    stack: ['React', 'Supabase', 'Tailwind CSS'],
+    live: 'https://institoothdentalclinic.institoothdentalclinic.workers.dev/',
+    code: null,
+  },
+  {
     title: 'StudySpot',
     image: '/Study_Spot.webp',
     desc: 'Discover the perfect spot to work, study, or collaborate. StudySpot helps students and professionals find and explore study spaces tailored to their needs.',
@@ -67,9 +83,11 @@ export default function Projects() {
                     <i className="ti ti-external-link" aria-hidden="true" /> Live
                   </a>
                 )}
-                <a href={p.code} className={proj.linkBtn} target="_blank" rel="noopener noreferrer">
-                  <i className="ti ti-brand-github" aria-hidden="true" /> Code
-                </a>
+                {p.code && (
+                  <a href={p.code} className={proj.linkBtn} target="_blank" rel="noopener noreferrer">
+                    <i className="ti ti-brand-github" aria-hidden="true" /> Code
+                  </a>
+                )}
               </div>
             </div>
           </div>

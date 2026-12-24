@@ -4,16 +4,16 @@ import skills from './Skills.module.css'
 
 const groups = [
   { title: 'Languages', color: 'indigo', tags: ['JavaScript', 'HTML5', 'CSS', 'TypeScript'] },
-  { title: 'Frameworks & Libraries', color: 'cyan', tags: ['React', 'React Native', 'Tailwind CSS', 'Expo'] },
+  { title: 'Frameworks & Libraries', color: 'cyan', tags: ['React', 'React Native', 'Tailwind CSS', 'Expo', 'Next.js'] },
   { title: 'Tools', color: 'violet', tags: ['Git', 'GitHub', 'Vite', 'Figma', 'VS Code'] },
-  { title: 'Backend & Services', color: 'green', tags: ['Supabase', 'Firebase', 'REST APIs', 'Vercel', 'Node.js'] },
+  { title: 'Backend & Services', color: 'green', tags: ['Supabase', 'Firebase', 'REST APIs', 'Vercel', 'Node.js', 'PostgreSQL'] },
 ]
 
 const icons = {
   JavaScript: 'brand-javascript', HTML5: 'brand-html5', CSS: 'brand-css3', TypeScript: 'brand-typescript',
-  React: 'brand-react', 'React Native': 'brand-react-native', 'Tailwind CSS': 'brand-tailwind', Expo: 'device-mobile',
+  React: 'brand-react', 'React Native': 'brand-react-native', 'Tailwind CSS': 'brand-tailwind', Expo: 'device-mobile', 'Next.js': 'brand-nextjs',
   Git: 'brand-git', GitHub: 'brand-github', Vite: 'brand-vite', Figma: 'brand-figma', 'VS Code': 'brand-vscode',
-  Supabase: 'brand-supabase', Firebase: 'brand-firebase', 'REST APIs': 'api', Vercel: 'brand-vercel', 'Node.js': 'brand-nodejs',
+  Supabase: 'brand-supabase', Firebase: 'brand-firebase', 'REST APIs': 'api', Vercel: 'brand-vercel', 'Node.js': 'brand-nodejs', PostgreSQL: 'database',
 }
 
 export default function Skills() {

@@ -10,7 +10,7 @@ const jobs = [
     desc: 'Building and shipping full web applications independently — from inventory systems to event platforms. Focused on React, Supabase, and deploying production-ready apps on Vercel.',
   },
   {
-    date: '2023 – 2026',
+    date: '2023 – 2027 (expected)',
     role: 'Computer Science Student',
     company: 'De La Salle Lipa',
     desc: 'Pursuing a Computer Science degree while building real-world apps including StudySpot (a study space discovery platform) and Eventure (a community event management platform) using React.',
